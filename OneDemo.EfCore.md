@@ -1,13 +1,13 @@
 # Objectives
 
-This project demonstrates using EntityFrameworkCore to:
+This project demonstrates:
 
-1. load related data using the following approaches:
+1. using EntityFrameworkCore to load related data using the following approaches:
     1. Lazy loading
     2. Eager loading
     3. Explicit loading
 
-2. Abstract EntityFrameworkCore with:
+2. abstracting EntityFrameworkCore with:
     1. Repository pattern
     2. CQRS pattern
  
@@ -77,7 +77,7 @@ _bloggingContext.Posts.Where(p => !string.IsNullOrWhiteSpace(p.Blog.Title)).Load
 ```
 
 # Abstracting EntityFrameworkCore
-## RepositoryPattern
+## Repository Pattern
 The controller `PeopleController` demonstrates how repository pattern is used to perform CRUD operations.
 1. Create a repository class (and corresponding interface) which takes `DbContext` and perform CRUD within the class.
 2. Create a `UnitOfWork` class and its interface which only has one method called `SaveChanges`.
@@ -91,3 +91,17 @@ public void ConfigureServices(IServiceCollection services)
 }
 ```
 3. Use the repository class to perform CRUD operations and `UnitOfWork` to persist the changes.
+
+## CQRS (Command Query Responsibility Segregation)
+The controller `AnimalController` demonstrates how CQRS is used to perform CRUD operations.
+1. Create one `AnimalCommandService` and one `AnimalQueryService` classes with relevant methods to read and write data.
+2. Inject the classes in `StartUp` class
+```c#
+public void ConfigureServices(IServiceCollection services)
+{
+    // ... other services
+    services.AddScoped<IAnimalQueryService, AnimalQueryService>();
+    services.AddScoped<IAnimalCommandService, AnimalCommandService>();
+}
+```
+3. Use the interfaces in controller to perform CRUD operations
