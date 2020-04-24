@@ -1,8 +1,8 @@
 # Objectives
-This project aims to demonstrate using MongoDb to persist data.
+This project aims to demonstrate using MongoDB to persist data.
 
 # Getting Started
-1. Install and run MongoDb locally
+1. Install and run MongoDB locally
 ```bash
 brew tap mongodb/brew
 brew install mongodb-community@4.2
@@ -18,12 +18,12 @@ exit
 ```
 3. Create an ASP.NET Web API project
 
-# Using MongoDb
-1. To use mongo db, we have to install the following package
+# Using MongoDB
+1. To use MongoDB, we have to install the following package
 ```bash
 dotnet add package MongoDB.Driver
 ```
 2. Prepare the domain model `Book` with a string property `Id` and `[BsonId`] attribute.
 3. Include the configuration in `appsettings.json`file and retrieved it at `StartUp`.
-4. Create a `BookService` class to initialise MongoDb client and perform CRUD. This service class will be used by the controller. Note: the scope has to be singleton as recommended by MongoDb.
+4. Create a `BookService` class to initialise MongoDB client and perform CRUD. This service class will be used by the controller. Note: the scope has to be singleton as recommended by MongoDB.
  
