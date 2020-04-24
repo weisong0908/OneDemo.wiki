@@ -3,5 +3,5 @@ Welcome to the OneDemo wiki! This project aims to serve as demonstration of vari
 The list of projects is as follows:
 | Project        | Area(s) to demonstrate |
 | :-------------- | :---------------------- |
-| [OneDemo.EfCore](https://github.com/weisong0908/OneDemo/wiki/OneDemo.EfCore) | EntityFrameworkCore, Repository pattern, CQRS pattern |
-| [OneDemo.Mongo](https://github.com/weisong0908/OneDemo/wiki/OneDemo.Mongo) | MongoDb |
+| [OneDemo.EfCore](https://github.com/weisong0908/OneDemo/wiki/OneDemo.EfCore) | EntityFrameworkCore, repository pattern, CQRS pattern |
+| [OneDemo.Mongo](https://github.com/weisong0908/OneDemo/wiki/OneDemo.Mongo) | MongoDB |
