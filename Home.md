@@ -4,3 +4,4 @@ The list of projects is as follows:
 | Project        | Area(s) to demonstrate |
 | :-------------- | :---------------------- |
 | [OneDemo.EfCore](https://github.com/weisong0908/OneDemo/wiki/OneDemo.EfCore) | EntityFrameworkCore |
+| [OneDemo.Mongo] (https://github.com/weisong0908/OneDemo/wiki/OneDemo.Mongo) | MongoDb |
