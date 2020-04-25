@@ -7,3 +7,4 @@ The list of projects is as follows:
 | [OneDemo.Mongo](https://github.com/weisong0908/OneDemo/wiki/OneDemo.Mongo) | MongoDB |
 |[OneDemo.Razor](https://github.com/weisong0908/OneDemo/wiki/OneDemo.Razor) | Razor Page |
 | [OneDemo.MemoryCache](https://github.com/weisong0908/OneDemo/wiki/OneDemo.MemoryCache) | Cache in-memory |
+| [OneDemo.RedisCache](https://github.com/weisong0908/OneDemo/wiki/OneDemo.RedisCache) | Redis cache |
