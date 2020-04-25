@@ -5,3 +5,4 @@ The list of projects is as follows:
 | :-------------- | :---------------------- |
 | [OneDemo.EfCore](https://github.com/weisong0908/OneDemo/wiki/OneDemo.EfCore) | EntityFrameworkCore, repository pattern, CQRS pattern |
 | [OneDemo.Mongo](https://github.com/weisong0908/OneDemo/wiki/OneDemo.Mongo) | MongoDB |
+|[OneDemo.Razor](https://github.com/weisong0908/OneDemo/wiki/OneDemo.Razor) | Razor Page |
