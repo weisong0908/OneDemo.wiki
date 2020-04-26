@@ -26,7 +26,7 @@ public static IHostBuilder CreateHostBuilder(string[] args) =>
     "AttachStackTrace": true,
     "Debug": true,
     "DiagnosticsLevel": "Error"
-  }
+}
 ```
 
 # Using Sentry
