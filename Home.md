@@ -10,3 +10,4 @@ The list of projects is as follows:
 | [OneDemo.RedisCache](https://github.com/weisong0908/OneDemo/wiki/OneDemo.RedisCache) | Redis cache |
 | [OneDemo.ResponseCache](https://github.com/weisong0908/OneDemo/wiki/OneDemo.ResponseCache) | HTTP response cache  |
 | [OneDemo.SentryLog](https://github.com/weisong0908/OneDemo/wiki/OneDemo.SentryLog) | Logging using Sentry.io |
+| [OneDemo.GithubActions](https://github.com/weisong0908/OneDemo/wiki/OneDemo.GithubActions) | Continuous integration |
